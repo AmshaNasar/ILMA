@@ -1,0 +1,122 @@
+[
+  {
+    "id": "pcos-ingredients-avoid",
+    "question": "What skincare ingredients should I avoid with PCOS?",
+    "keywords": ["pcos", "polycystic ovary", "hormonal acne", "ingredients avoid", "endocrine disruptor pcos"],
+    "answer": "With PCOS, avoid ingredients that can disrupt hormone signalling: parabens (methylparaben, propylparaben), phthalates (often hidden as 'fragrance'), and oxybenzone in sunscreens. Synthetic fragrances are also worth avoiding as they commonly contain undisclosed hormone-active compounds. Look for 'fragrance-free' and 'paraben-free' on labels."
+  },
+  {
+    "id": "pcos-skincare-routine",
+    "question": "What is the best skincare routine for PCOS?",
+    "keywords": ["pcos", "skincare routine", "hormonal acne routine", "polycystic"],
+    "answer": "For PCOS skin (often oily with hormonal breakouts): AM — gentle non-comedogenic cleanser, niacinamide serum (regulates sebum), oil-free moisturiser, SPF 30+. PM — same cleanser, salicylic acid 0.5–2% (unclogs pores), lightweight moisturiser. Avoid heavy oils and fragrance. Niacinamide 5–10% is particularly beneficial as it reduces androgen-driven oiliness."
+  },
+  {
+    "id": "pcos-niacinamide",
+    "question": "Is niacinamide good for PCOS skin?",
+    "keywords": ["niacinamide", "pcos", "vitamin b3", "sebum", "oily skin pcos"],
+    "answer": "Yes — niacinamide (vitamin B3) is one of the best ingredients for PCOS-related skin concerns. It regulates sebum production, reduces pore appearance, calms inflammation from hormonal breakouts, and is safe to use daily. A 5% concentration is effective; 10% can be used for more stubborn oiliness. It has no known hormonal activity."
+  },
+  {
+    "id": "acne-routine",
+    "question": "What skincare routine is best for acne-prone skin?",
+    "keywords": ["acne", "acne-prone", "breakouts", "routine acne", "pimples"],
+    "answer": "AM: gentle foaming or gel cleanser, niacinamide or azelaic acid serum, oil-free moisturiser, SPF 30+ (non-comedogenic). PM: same cleanser, salicylic acid (BHA) toner or serum, then retinol or adapalene 2–3x per week (start slowly), light moisturiser. Avoid physical scrubs, heavy oils (coconut oil, cocoa butter), and alcohol-heavy toners which strip the skin and trigger rebound oiliness."
+  },
+  {
+    "id": "acne-ingredients-avoid",
+    "question": "What ingredients are bad for acne?",
+    "keywords": ["acne", "comedogenic", "breakouts ingredients", "pimples cause", "clog pores"],
+    "answer": "Avoid highly comedogenic ingredients: coconut oil, cocoa butter, isopropyl myristate, lanolin, sodium lauryl sulfate. Also avoid heavy silicones in leave-on products if you're acne-prone. Fragrance and alcohol denat. can trigger inflammation. Look for 'non-comedogenic' and 'oil-free' labels. Salicylic acid, niacinamide, benzoyl peroxide, and azelaic acid are acne-safe actives."
+  },
+  {
+    "id": "eczema-routine",
+    "question": "What skincare routine should I follow for eczema?",
+    "keywords": ["eczema", "atopic dermatitis", "eczema routine", "dry itchy skin", "sensitive eczema"],
+    "answer": "Eczema skin needs barrier repair above all. AM & PM: gentle fragrance-free cream cleanser (avoid foaming cleansers), apply moisturiser within 3 minutes of washing while skin is damp — look for ceramide-rich creams (CeraVe, Eucerin). Avoid anything with fragrance, alcohol, SLS, or preservatives like methylisothiazolinone (MI). During flares, apply prescribed corticosteroid first, then moisturiser on top."
+  },
+  {
+    "id": "eczema-ingredients-avoid",
+    "question": "What ingredients trigger eczema flares?",
+    "keywords": ["eczema", "triggers", "flare", "atopic dermatitis", "ingredients eczema", "sensitiser"],
+    "answer": "Common eczema triggers in skincare: fragrances (both synthetic and natural), methylisothiazolinone (MI/MCI) preservatives, sodium lauryl sulfate (SLS), lanolin, propylene glycol, and formaldehyde-releasing preservatives (DMDM hydantoin, imidazolidinyl urea). Also watch for essential oils — lavender, tea tree, and citrus oils are frequent sensitisers despite being 'natural'."
+  },
+  {
+    "id": "retinol-safety",
+    "question": "Is retinol safe to use? What should I know?",
+    "keywords": ["retinol", "retinoid", "vitamin A", "retinol safe", "retinol side effects"],
+    "answer": "Retinol is one of the most evidence-backed anti-ageing and acne ingredients but needs care: start at 0.025–0.1% 2x per week and increase slowly. Always use SPF the next morning as it increases photosensitivity. It causes initial purging and dryness — this is normal for the first 4–8 weeks. Avoid during pregnancy (use bakuchiol as a plant-based alternative instead). Not recommended on eczema-prone or rosacea skin without dermatologist guidance."
+  },
+  {
+    "id": "retinol-pregnancy",
+    "question": "Can I use retinol during pregnancy?",
+    "keywords": ["retinol pregnancy", "retinoid pregnant", "vitamin A pregnancy", "safe pregnancy skincare"],
+    "answer": "No — retinol and all retinoids (tretinoin, adapalene, isotretinoin) are contraindicated during pregnancy due to risk of teratogenicity (harm to the developing baby). Switch to bakuchiol, a plant-derived alternative with similar effects but no known risks. Also avoid salicylic acid above 2% and chemical sunscreen ingredients like oxybenzone during pregnancy. Stick to physical SPF (zinc oxide, titanium dioxide)."
+  },
+  {
+    "id": "fragrance-skin",
+    "question": "Why is fragrance bad for skin?",
+    "keywords": ["fragrance", "parfum", "scent", "fragrance free", "sensitive skin fragrance"],
+    "answer": "Fragrance (listed as 'fragrance', 'parfum', or 'perfume') is one of the top 5 contact allergens. It's a blanket term covering potentially hundreds of undisclosed chemicals, some of which are known sensitisers (linalool, limonene, eugenol) and suspected endocrine disruptors. Even people without known allergies can develop sensitisation over time. 'Fragrance-free' is safer than 'unscented' — unscented products can still contain masking fragrances."
+  },
+  {
+    "id": "parabens-safety",
+    "question": "Are parabens dangerous? Should I avoid them?",
+    "keywords": ["parabens", "methylparaben", "propylparaben", "paraben safe", "preservative"],
+    "answer": "Parabens are preservatives with weak oestrogenic activity — they can mimic oestrogen but at levels much lower than naturally occurring hormones. Current EU and FDA regulations deem them safe at approved concentrations. However, for people with hormone-sensitive conditions (PCOS, endometriosis, ER+ breast cancer) or during pregnancy, avoiding propylparaben and butylparaben is a reasonable precaution given the uncertainty. Methylparaben and ethylparaben are considered lower risk."
+  },
+  {
+    "id": "sunscreen-daily",
+    "question": "Do I need sunscreen every day?",
+    "keywords": ["sunscreen", "SPF", "daily sunscreen", "UV protection", "sunscreen indoors"],
+    "answer": "Yes — SPF is the single most evidence-backed anti-ageing and skin-protection step. UVA rays (which cause ageing and DNA damage) penetrate windows and are present year-round even on cloudy days. For darker skin tones (Fitzpatrick IV–VI), SPF is equally important for preventing hyperpigmentation and skin cancer, which is often diagnosed later and at more advanced stages in darker-skinned individuals. Aim for SPF 30 minimum daily, SPF 50 for outdoor exposure."
+  },
+  {
+    "id": "vitamin-c-serum",
+    "question": "How do I use vitamin C serum?",
+    "keywords": ["vitamin C", "ascorbic acid", "vitamin c serum", "brightening", "hyperpigmentation"],
+    "answer": "Apply vitamin C (ascorbic acid) in the AM after cleansing, before moisturiser and SPF. Look for 10–20% L-ascorbic acid at pH below 3.5 for maximum efficacy. It brightens, boosts collagen, and enhances SPF protection. It oxidises quickly — store in a dark cool place and replace when it turns orange/brown. If irritating, try a vitamin C derivative (ascorbyl glucoside, sodium ascorbyl phosphate) which is gentler but slightly less potent."
+  },
+  {
+    "id": "hyaluronic-acid",
+    "question": "How does hyaluronic acid work?",
+    "keywords": ["hyaluronic acid", "HA", "hydration", "moisturiser", "plumping"],
+    "answer": "Hyaluronic acid (HA) is a humectant — it draws water from the environment and deeper skin layers to the surface. Apply to damp skin and seal with a moisturiser immediately, otherwise in dry climates it can actually pull moisture out of your skin. HA is safe for all skin types including acne-prone, sensitive, and eczema skin. It has no hormonal activity and no known adverse effects at cosmetic concentrations."
+  },
+  {
+    "id": "endocrine-disruptors",
+    "question": "What are endocrine disruptors in skincare?",
+    "keywords": ["endocrine disruptor", "hormone disruptor", "EDC", "hormone mimicking", "xenoestrogen"],
+    "answer": "Endocrine disruptors are chemicals that interfere with hormone signalling. Common ones in skincare: oxybenzone and octinoxate (chemical sunscreens), parabens (propyl/butylparaben), phthalates (often in 'fragrance'), triclosan (antibacterial products), and BHA/BHT preservatives. The risk depends on cumulative exposure and individual sensitivity. For hormonal conditions like PCOS or endometriosis, reducing total load is a sensible precaution."
+  },
+  {
+    "id": "rosacea-routine",
+    "question": "What skincare works for rosacea?",
+    "keywords": ["rosacea", "redness", "flushing", "sensitive rosacea", "rosacea routine"],
+    "answer": "Rosacea skin needs gentle, barrier-supporting products. Use a mild cream cleanser (not foaming), azelaic acid 10–15% (reduces redness and papules, prescription at 15–20%), and a mineral SPF (zinc oxide). Avoid: retinol, AHAs, alcohol, witch hazel, menthol, physical exfoliants, and fragrance — all can trigger flushing. Niacinamide 4% can also help reduce redness. Always patch test new products and introduce one at a time."
+  },
+  {
+    "id": "skincare-routine-order",
+    "question": "What order should I apply skincare products?",
+    "keywords": ["skincare order", "routine order", "layering products", "apply skincare", "serum moisturiser order"],
+    "answer": "AM order: Cleanser → Toner (optional) → Vitamin C serum → Moisturiser → SPF (last, never mix into other products). PM order: Cleanser → Exfoliant/BHA (2–3x week) → Retinol or treatment serum → Moisturiser. General rule: thinnest to thickest consistency, water-based before oil-based. Wait 5–10 minutes after actives (retinol, AHAs, vitamin C) before applying the next step."
+  },
+  {
+    "id": "spf-types",
+    "question": "What is the difference between mineral and chemical sunscreen?",
+    "keywords": ["mineral sunscreen", "chemical sunscreen", "zinc oxide", "oxybenzone", "SPF type"],
+    "answer": "Mineral (physical) SPF uses zinc oxide or titanium dioxide — they sit on the skin and physically reflect UV rays. Better for sensitive, rosacea, or acne-prone skin, and safer during pregnancy. Chemical SPF absorbs UV and converts it to heat — lighter texture, easier to apply, but ingredients like oxybenzone are suspected endocrine disruptors. For daily use, mineral SPF is the safer choice especially for hormonal conditions."
+  },
+  {
+    "id": "salicylic-acid-use",
+    "question": "How should I use salicylic acid?",
+    "keywords": ["salicylic acid", "BHA", "exfoliant", "pores", "salicylic acid how to use"],
+    "answer": "Salicylic acid (BHA) is oil-soluble and penetrates pores to dissolve debris — ideal for acne, blackheads, and congestion. Use 0.5–2% in a toner, serum, or cleanser, 2–3x per week initially. Leave-on formulas are more effective than wash-off. Don't use on the same night as retinol. Avoid above 2% during pregnancy. Rosacea and eczema skin should use with caution — start with a very low concentration and patch test."
+  },
+  {
+    "id": "double-cleansing",
+    "question": "Should I double cleanse?",
+    "keywords": ["double cleanse", "cleansing", "oil cleanser", "makeup removal", "cleansing routine"],
+    "answer": "Double cleansing (oil cleanser first, then water-based cleanser) is useful if you wear SPF or makeup, as water-based cleansers alone often don't fully remove them. Use a gentle micellar oil or cleansing balm first, then your regular cleanser. Not essential if you don't wear heavy SPF or makeup. Avoid if you have eczema or a very compromised barrier — one gentle cleanser is enough."
+  }
+]

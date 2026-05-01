@@ -1,0 +1,148 @@
+/* ILMA Design System
+ * ──────────────────────
+ * Tokens preserved from the v0 HTML mockup so the React build matches
+ * the agreed visual language. Do not edit values here without an updated
+ * design review — these are the brand colors.
+ */
+
+:root {
+  /* Brand palette */
+  --maroon: #7d2a3c;
+  --maroon-deep: #5e1d2c;
+  --maroon-light: #a84060;
+  --pink: #c97a8a;
+  --blush: #f2d0d8;
+  --light: #fdf5f7;
+  --white: #ffffff;
+
+  /* Text */
+  --text-dark: #2c1018;
+  --text-mid: #6b3544;
+  --text-muted: #b08090;
+
+  /* Semantic */
+  --green: #2d7d58;
+  --green-light: #4dc78e;
+  --amber: #c47c1a;
+  --amber-light: #f0b040;
+  --red: #c0392b;
+  --red-light: #e74c3c;
+
+  /* Surfaces */
+  --surface-pink: #f0e6ea;
+  --shadow: 0 4px 20px rgba(125, 42, 60, 0.1);
+  --shadow-sm: 0 2px 8px rgba(125, 42, 60, 0.08);
+  --shadow-lg: 0 8px 24px rgba(125, 42, 60, 0.3);
+
+  /* Radii */
+  --r: 16px;
+  --r-sm: 10px;
+  --r-xs: 8px;
+
+  /* Type */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  font-family: var(--font-body);
+  background: var(--surface-pink);
+  color: var(--text-dark);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px 0;
+}
+
+input,
+textarea,
+button,
+select {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* The phone shell — preserved from the v0 mockup */
+.phone {
+  width: 390px;
+  height: 844px;
+  background: var(--light);
+  border-radius: 40px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.25), 0 0 0 1px rgba(0, 0, 0, 0.1);
+}
+
+/* When viewing on a real mobile device, drop the phone frame and go full-bleed */
+@media (max-width: 480px) {
+  body {
+    padding: 0;
+    background: var(--light);
+  }
+  .phone {
+    width: 100vw;
+    height: 100vh;
+    border-radius: 0;
+    box-shadow: none;
+  }
+}
+
+/* Scroll area — hide scrollbars while preserving scroll */
+.scroll-area {
+  height: 100%;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.scroll-area::-webkit-scrollbar {
+  display: none;
+}
+
+/* Utility: skinny scrollbar-free horizontal scroll */
+.h-scroll {
+  display: flex;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.h-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* Page transition */
+.fade-in {
+  animation: fadeIn 0.35s ease;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
